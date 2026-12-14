@@ -1,6 +1,6 @@
 # Calculator API
 
-A small FastAPI project with addition and subtraction endpoints.
+A small FastAPI project with addition, subtraction, and multiplication endpoints.
 
 ## Project structure
 
@@ -10,12 +10,15 @@ A small FastAPI project with addition and subtraction endpoints.
 |   +-- api/
 |   |   +-- routes/
 |   |       +-- addition.py
+|   |       +-- multiplication.py
 |   |       +-- subtraction.py
 |   +-- schemas/
 |   |   +-- addition.py
+|   |   +-- multiplication.py
 |   |   +-- subtraction.py
 |   +-- services/
 |   |   +-- addition.py
+|   |   +-- multiplication.py
 |   |   +-- subtraction.py
 |   +-- main.py
 +-- requirements.txt
@@ -70,3 +73,13 @@ The endpoint subtracts `b` from `a`.
 ```
 
 Response: `{"result": 4}`
+
+## Multiplication
+
+`POST /api/v1/multiply`
+
+```json
+{"a": 12, "b": 8}
+```
+
+Response: `{"result": 96}`
