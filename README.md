@@ -34,6 +34,21 @@ uvicorn app.main:app --reload
 The API runs at `http://127.0.0.1:8000`. Interactive documentation is available at
 `http://127.0.0.1:8000/docs`.
 
+## Run with Docker Compose
+
+Build the image and start the API in the background:
+
+```bash
+docker compose up -d --build
+```
+
+The API is available at `http://localhost:8030`, and Swagger UI is at
+`http://localhost:8030/docs`. Stop the container with:
+
+```bash
+docker compose down
+```
+
 ## Addition
 
 `POST /api/v1/add`
