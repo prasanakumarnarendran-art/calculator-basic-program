@@ -1,1 +1,57 @@
-# calculator-basic-program
+# Calculator API
+
+A small FastAPI project with addition and subtraction endpoints.
+
+## Project structure
+
+```text
+.
++-- app/
+|   +-- api/
+|   |   +-- routes/
+|   |       +-- addition.py
+|   |       +-- subtraction.py
+|   +-- schemas/
+|   |   +-- addition.py
+|   |   +-- subtraction.py
+|   +-- services/
+|   |   +-- addition.py
+|   |   +-- subtraction.py
+|   +-- main.py
++-- requirements.txt
+```
+
+## Run locally
+
+```bash
+python -m venv .venv
+# Windows: .venv\Scripts\activate
+# macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+```
+
+The API runs at `http://127.0.0.1:8000`. Interactive documentation is available at
+`http://127.0.0.1:8000/docs`.
+
+## Addition
+
+`POST /api/v1/add`
+
+```json
+{"a": 12, "b": 8}
+```
+
+Response: `{"result": 20}`
+
+## Subtraction
+
+`POST /api/v1/subtract`
+
+The endpoint subtracts `b` from `a`.
+
+```json
+{"a": 12, "b": 8}
+```
+
+Response: `{"result": 4}`
